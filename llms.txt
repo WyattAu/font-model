@@ -1,0 +1,14 @@
+# font-model
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [font-model](https://docs.rs/font-model): v?, 
+
+## Docs
+
+- [font-model site](https://font-model.wyattau.com/)
+- [Source](https://github.com/WyattAu/font-model)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
