@@ -1,10 +1,10 @@
 # font-model
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Editable in-memory font model: glyph outlines, cmap formats 4 and 12, metrics, validation, and subsetting. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [font-model](https://docs.rs/font-model): v?, 
+- [font-model](https://docs.rs/font-model): v0.1.1, Editable in-memory font model: glyph outlines, cmap formats 4 and 12, metrics, validation, and subsetting
 
 ## Docs
 
