@@ -66,3 +66,5 @@ undocumented_unsafe_blocks = "deny"
 lto = "fat"
 codegen-units = 1
 strip = true
+[profile.test]
+overflow-checks = true
